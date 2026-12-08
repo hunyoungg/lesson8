@@ -19,7 +19,7 @@ def home():
 
         # Source: https://pencilprogrammer.com/format-currency-python/
         formatted_pred = "${:,.2f}".format(prediction)
-        return render_template('index.html', prediction=formatted_pred)
+        return render_template('index.html', prediction=prediction)
 
     return render_template('index.html')
 
